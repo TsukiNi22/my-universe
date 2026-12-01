@@ -32,12 +32,22 @@ if __name__ != "__main__":
     exit(ERROR.FATAL)
 
 ##### Tools #####
-def changes(previous: dict, catalog: dict) -> list[str]: # "name version" of every source whose versions changed
-    before = {e["name"]: (e.get("version"), e.get("pre")) for e in previous.get("sources", [])}
+def changes(previous: dict, catalog: dict) -> list[str]: # Only the versions that changed: "name 1.2.0-1", "name pre 1.3.0-4", "name 1.2.0-1 / pre 1.3.0-4"
+    before = {e["name"]: (e.get("version") or "", e.get("pre") or "") for e in previous.get("sources", [])}
     out: list[str] = []
     for entry in catalog["sources"]:
-        if before.get(entry["name"]) != (entry["version"], entry["pre"]):
-            out.append(f"{entry['name']} {entry['version'] or entry['pre'] or 'none'}")
+        version, pre = entry["version"] or "", entry["pre"] or ""
+        if entry["name"] not in before: # a new source: what it has
+            out.append(f"{entry['name']} {version or (f'pre {pre}' if pre else 'none')}")
+            continue
+        old_version, old_pre = before[entry["name"]]
+        stable_changed, pre_changed = version != old_version, pre != old_pre
+        if stable_changed and pre_changed:
+            out.append(f"{entry['name']} {version or 'none'} / pre {pre or 'none'}")
+        elif stable_changed:
+            out.append(f"{entry['name']} {version or 'none'}")
+        elif pre_changed:
+            out.append(f"{entry['name']} pre {pre or 'none'}")
     removed = set(before) - {e["name"] for e in catalog["sources"]}
     return out + [f"{name} removed" for name in sorted(removed)]
 
