@@ -64,3 +64,12 @@ main = "xmouse"
 summary_en = "One cursor, keyboard and clipboard across a network of screens (Linux / Windows / Android), Qt6, TLS 1.3 post-quantum"
 summary_fr = "Un curseur, un clavier et un presse-papiers sur un réseau d'écrans (Linux / Windows / Android), Qt6, TLS 1.3 post-quantique"
 docs = "https://tsukini22.github.io/xmouse/docs/"
+
+[[source]]
+name = "xnote"
+repo = "xnote"
+category = "ai-made"
+main = "xnote"
+summary_en = "Next x tool on the same base (C++20, libutils, CI/CD, signed packages, docs): its features are on the way"
+summary_fr = "Prochain outil x sur la même base (C++20, libutils, CI/CD, paquets signés, doc) : ses fonctions arrivent"
+docs = "https://tsukini22.github.io/xnote/docs/"

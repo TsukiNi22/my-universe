@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-11-28",
+  "updated": "2026-12-01",
   "sources": [
     {
       "name": "libutils",
@@ -659,6 +659,26 @@
         }
       ],
       "updated": "2026-11-24"
+    },
+    {
+      "name": "xnote",
+      "repo": "xnote",
+      "category": "ai-made",
+      "private": false,
+      "main": "xnote",
+      "summary": {
+        "en": "Next x tool on the same base (C++20, libutils, CI/CD, signed packages, docs): its features are on the way",
+        "fr": "Prochain outil x sur la même base (C++20, libutils, CI/CD, paquets signés, doc) : ses fonctions arrivent"
+      },
+      "repository": "https://github.com/TsukiNi22/xnote",
+      "pages": "https://tsukini22.github.io/xnote",
+      "docs": "https://tsukini22.github.io/xnote/docs/",
+      "formats": {},
+      "version": "",
+      "pre": "",
+      "release": null,
+      "packages": [],
+      "updated": "2026-12-01"
     }
   ]
 }
