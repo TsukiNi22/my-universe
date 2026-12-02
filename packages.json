@@ -618,14 +618,33 @@
           ]
         }
       },
-      "version": "",
+      "version": "1.0.17-1",
       "pre": "1.0.16-19",
-      "release": null,
+      "release": {
+        "tag": "v1.0.17",
+        "date": "2026-12-02",
+        "url": "https://github.com/TsukiNi22/xmouse/releases/tag/v1.0.17"
+      },
       "packages": [
+        {
+          "name": "mingw64-xmouse",
+          "version": "1.0.17-1",
+          "description": "Project xmouse (global)"
+        },
+        {
+          "name": "mingw64-xmouse-db",
+          "version": "1.0.17-1",
+          "description": "Project xmouse (debug)"
+        },
         {
           "name": "mingw64-xmouse-db-pre",
           "version": "1.0.16-19",
           "description": "Project xmouse (debug)"
+        },
+        {
+          "name": "mingw64-xmouse-op",
+          "version": "1.0.17-1",
+          "description": "Project xmouse (optimized)"
         },
         {
           "name": "mingw64-xmouse-op-pre",
@@ -638,14 +657,34 @@
           "description": "Project xmouse (global)"
         },
         {
+          "name": "xmouse",
+          "version": "1.0.17-1",
+          "description": "Project xmouse (global)"
+        },
+        {
+          "name": "xmouse-as",
+          "version": "1.0.17-1",
+          "description": "Project xmouse (asan)"
+        },
+        {
           "name": "xmouse-as-pre",
           "version": "1.0.16-19",
           "description": "Project xmouse (asan)"
         },
         {
+          "name": "xmouse-db",
+          "version": "1.0.17-1",
+          "description": "Project xmouse (debug)"
+        },
+        {
           "name": "xmouse-db-pre",
           "version": "1.0.16-19",
           "description": "Project xmouse (debug)"
+        },
+        {
+          "name": "xmouse-op",
+          "version": "1.0.17-1",
+          "description": "Project xmouse (optimized)"
         },
         {
           "name": "xmouse-op-pre",
@@ -658,7 +697,7 @@
           "description": "Project xmouse (global)"
         }
       ],
-      "updated": "2026-11-24"
+      "updated": "2026-12-02"
     },
     {
       "name": "xnote",
