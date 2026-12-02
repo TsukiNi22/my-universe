@@ -732,11 +732,56 @@
       "repository": "https://github.com/TsukiNi22/xcluster",
       "pages": "https://tsukini22.github.io/xcluster",
       "docs": "https://tsukini22.github.io/xcluster/docs/",
-      "formats": {},
-      "version": "",
+      "formats": {
+        "rpm": {
+          "releases": [
+            "44"
+          ],
+          "arches": [
+            "x86_64"
+          ]
+        },
+        "deb": {
+          "arches": [
+            "amd64"
+          ]
+        },
+        "arch": {
+          "db": "xcluster",
+          "arches": [
+            "x86_64"
+          ]
+        }
+      },
+      "version": "2.1.0-1",
       "pre": "",
-      "release": null,
-      "packages": [],
+      "release": {
+        "tag": "v2.1.0",
+        "date": "2026-12-02",
+        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v2.1.0"
+      },
+      "packages": [
+        {
+          "name": "xcluster",
+          "version": "2.1.0-1",
+          "description": "Project xcluster (global)"
+        },
+        {
+          "name": "xcluster-as",
+          "version": "2.1.0-1",
+          "description": "Project xcluster (asan)"
+        },
+        {
+          "name": "xcluster-db",
+          "version": "2.1.0-1",
+          "description": "Project xcluster (debug)"
+        },
+        {
+          "name": "xcluster-op",
+          "version": "2.1.0-1",
+          "description": "Project xcluster (optimized)"
+        }
+      ],
       "updated": "2026-12-02"
     }
   ]
