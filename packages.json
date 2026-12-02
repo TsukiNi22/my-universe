@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-12-01",
+  "updated": "2026-12-02",
   "sources": [
     {
       "name": "libutils",
@@ -679,6 +679,26 @@
       "release": null,
       "packages": [],
       "updated": "2026-12-01"
+    },
+    {
+      "name": "xcluster",
+      "repo": "xcluster",
+      "category": "ai-made",
+      "private": false,
+      "main": "xcluster",
+      "summary": {
+        "en": "Runs many Claude Code sessions at once (terminal, window, web page, phone), driven by a global session by text or voice",
+        "fr": "Lance plein de sessions Claude Code à la fois (terminal, fenêtre, page web, téléphone), pilotées par une session globale au texte ou à la voix"
+      },
+      "repository": "https://github.com/TsukiNi22/xcluster",
+      "pages": "https://tsukini22.github.io/xcluster",
+      "docs": "https://tsukini22.github.io/xcluster/docs/",
+      "formats": {},
+      "version": "",
+      "pre": "",
+      "release": null,
+      "packages": [],
+      "updated": "2026-12-02"
     }
   ]
 }

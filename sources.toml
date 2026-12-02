@@ -73,3 +73,12 @@ main = "xnote"
 summary_en = "Next x tool on the same base (C++20, libutils, CI/CD, signed packages, docs): its features are on the way"
 summary_fr = "Prochain outil x sur la même base (C++20, libutils, CI/CD, paquets signés, doc) : ses fonctions arrivent"
 docs = "https://tsukini22.github.io/xnote/docs/"
+
+[[source]]
+name = "xcluster"
+repo = "xcluster"
+category = "ai-made"
+main = "xcluster"
+summary_en = "Runs many Claude Code sessions at once (terminal, window, web page, phone), driven by a global session by text or voice"
+summary_fr = "Lance plein de sessions Claude Code à la fois (terminal, fenêtre, page web, téléphone), pilotées par une session globale au texte ou à la voix"
+docs = "https://tsukini22.github.io/xcluster/docs/"
