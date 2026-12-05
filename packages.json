@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-12-04",
+  "updated": "2026-12-05",
   "sources": [
     {
       "name": "libutils",
@@ -712,12 +712,68 @@
       "repository": "https://github.com/TsukiNi22/xnote",
       "pages": "https://tsukini22.github.io/xnote",
       "docs": "https://tsukini22.github.io/xnote/docs/",
-      "formats": {},
+      "formats": {
+        "rpm": {
+          "releases": [
+            "44"
+          ],
+          "arches": [
+            "x86_64"
+          ]
+        },
+        "deb": {
+          "arches": [
+            "amd64"
+          ]
+        },
+        "arch": {
+          "db": "xnote",
+          "arches": [
+            "x86_64"
+          ]
+        }
+      },
       "version": "",
-      "pre": "",
+      "pre": "1.2.0-3",
       "release": null,
-      "packages": [],
-      "updated": "2026-12-01"
+      "packages": [
+        {
+          "name": "mingw64-xnote-db-pre",
+          "version": "1.2.0-3",
+          "description": "Project xnote (debug)"
+        },
+        {
+          "name": "mingw64-xnote-op-pre",
+          "version": "1.2.0-3",
+          "description": "Project xnote (optimized)"
+        },
+        {
+          "name": "mingw64-xnote-pre",
+          "version": "1.2.0-3",
+          "description": "Project xnote (global)"
+        },
+        {
+          "name": "xnote-as-pre",
+          "version": "1.2.0-3",
+          "description": "Project xnote (asan)"
+        },
+        {
+          "name": "xnote-db-pre",
+          "version": "1.2.0-3",
+          "description": "Project xnote (debug)"
+        },
+        {
+          "name": "xnote-op-pre",
+          "version": "1.2.0-3",
+          "description": "Project xnote (optimized)"
+        },
+        {
+          "name": "xnote-pre",
+          "version": "1.2.0-3",
+          "description": "Project xnote (global)"
+        }
+      ],
+      "updated": "2026-12-05"
     },
     {
       "name": "xcluster",
@@ -753,36 +809,36 @@
           ]
         }
       },
-      "version": "2.5.4-1",
+      "version": "2.15.0-1",
       "pre": "",
       "release": {
-        "tag": "v2.5.4",
-        "date": "2026-12-04",
-        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v2.5.4"
+        "tag": "v2.15.0",
+        "date": "2026-12-05",
+        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v2.15.0"
       },
       "packages": [
         {
           "name": "xcluster",
-          "version": "2.5.4-1",
+          "version": "2.15.0-1",
           "description": "Project xcluster (global)"
         },
         {
           "name": "xcluster-as",
-          "version": "2.5.4-1",
+          "version": "2.15.0-1",
           "description": "Project xcluster (asan)"
         },
         {
           "name": "xcluster-db",
-          "version": "2.5.4-1",
+          "version": "2.15.0-1",
           "description": "Project xcluster (debug)"
         },
         {
           "name": "xcluster-op",
-          "version": "2.5.4-1",
+          "version": "2.15.0-1",
           "description": "Project xcluster (optimized)"
         }
       ],
-      "updated": "2026-12-04"
+      "updated": "2026-12-05"
     }
   ]
 }
