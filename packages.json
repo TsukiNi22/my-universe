@@ -812,9 +812,9 @@
       "version": "2.20.0-1",
       "pre": "",
       "release": {
-        "tag": "v2.20.0",
-        "date": "2026-12-06",
-        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v2.20.0"
+        "tag": "v3.1.1",
+        "date": "2026-12-08",
+        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v3.1.1"
       },
       "packages": [
         {
