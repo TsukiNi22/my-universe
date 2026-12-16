@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "sources": [
     {
       "name": "libutils",
@@ -809,36 +809,36 @@
           ]
         }
       },
-      "version": "3.1.2-1",
+      "version": "3.3.1-1",
       "pre": "",
       "release": {
-        "tag": "v3.2.0",
+        "tag": "v3.3.1",
         "date": "2026-12-15",
-        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v3.2.0"
+        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v3.3.1"
       },
       "packages": [
         {
           "name": "xcluster",
-          "version": "3.1.2-1",
+          "version": "3.3.1-1",
           "description": "Project xcluster (global)"
         },
         {
           "name": "xcluster-as",
-          "version": "3.1.2-1",
+          "version": "3.3.1-1",
           "description": "Project xcluster (asan)"
         },
         {
           "name": "xcluster-db",
-          "version": "3.1.2-1",
+          "version": "3.3.1-1",
           "description": "Project xcluster (debug)"
         },
         {
           "name": "xcluster-op",
-          "version": "3.1.2-1",
+          "version": "3.3.1-1",
           "description": "Project xcluster (optimized)"
         }
       ],
-      "updated": "2026-12-15"
+      "updated": "2026-12-16"
     }
   ]
 }
