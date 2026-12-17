@@ -82,3 +82,12 @@ main = "xcluster"
 summary_en = "Runs many Claude Code sessions at once (terminal, window, web page, phone), driven by a global session by text or voice"
 summary_fr = "Lance plein de sessions Claude Code à la fois (terminal, fenêtre, page web, téléphone), pilotées par une session globale au texte ou à la voix"
 docs = "https://tsukini22.github.io/xcluster/docs/"
+
+[[source]]
+name = "libasmatic"
+repo = "libasmatic"
+category = "hand-made"
+main = "libasmatic"
+summary_en = "x86-64 NASM static library without libc: own _start, init / fini arrays, strings, arrays, C header"
+summary_fr = "Bibliothèque statique x86-64 NASM sans libc : _start maison, tableaux init / fini, chaînes, tableaux, en-tête C"
+docs = "https://tsukini22.github.io/libasmatic/docs/"
