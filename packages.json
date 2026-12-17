@@ -40,7 +40,7 @@
         }
       },
       "version": "5.0.0-1",
-      "pre": "5.2.1-51",
+      "pre": "5.3.0-52",
       "release": {
         "tag": "v5.0.0",
         "date": "2026-11-26",
@@ -59,7 +59,7 @@
         },
         {
           "name": "libutils-as-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (asan)"
         },
         {
@@ -69,7 +69,7 @@
         },
         {
           "name": "libutils-db-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (debug)"
         },
         {
@@ -84,7 +84,7 @@
         },
         {
           "name": "libutils-dev-as-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (headers/cmake)"
         },
         {
@@ -94,7 +94,7 @@
         },
         {
           "name": "libutils-dev-db-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (headers/cmake)"
         },
         {
@@ -104,12 +104,12 @@
         },
         {
           "name": "libutils-dev-op-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (headers/cmake)"
         },
         {
           "name": "libutils-dev-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (headers/cmake)"
         },
         {
@@ -119,12 +119,12 @@
         },
         {
           "name": "libutils-op-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (optimized)"
         },
         {
           "name": "libutils-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (global)"
         },
         {
@@ -139,7 +139,7 @@
         },
         {
           "name": "mingw64-libutils-db-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (debug)"
         },
         {
@@ -154,7 +154,7 @@
         },
         {
           "name": "mingw64-libutils-dev-db-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (headers/cmake)"
         },
         {
@@ -164,12 +164,12 @@
         },
         {
           "name": "mingw64-libutils-dev-op-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (headers/cmake)"
         },
         {
           "name": "mingw64-libutils-dev-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (headers/cmake)"
         },
         {
@@ -179,12 +179,12 @@
         },
         {
           "name": "mingw64-libutils-op-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (optimized)"
         },
         {
           "name": "mingw64-libutils-pre",
-          "version": "5.2.1-51",
+          "version": "5.3.0-52",
           "description": "C++20 utility library (global)"
         }
       ],
@@ -839,6 +839,91 @@
         }
       ],
       "updated": "2026-12-16"
+    },
+    {
+      "name": "libasmatic",
+      "repo": "libasmatic",
+      "category": "hand-made",
+      "private": false,
+      "main": "libasmatic",
+      "summary": {
+        "en": "x86-64 NASM static library without libc: own _start, init / fini arrays, strings, arrays, C header",
+        "fr": "Bibliothèque statique x86-64 NASM sans libc : _start maison, tableaux init / fini, chaînes, tableaux, en-tête C"
+      },
+      "repository": "https://github.com/TsukiNi22/libasmatic",
+      "pages": "https://tsukini22.github.io/libasmatic",
+      "docs": "https://tsukini22.github.io/libasmatic/docs/",
+      "formats": {
+        "rpm": {
+          "releases": [
+            "44"
+          ],
+          "arches": [
+            "x86_64"
+          ]
+        },
+        "deb": {
+          "arches": [
+            "amd64"
+          ]
+        },
+        "arch": {
+          "db": "libasmatic",
+          "arches": [
+            "x86_64"
+          ]
+        }
+      },
+      "version": "0.5.0-1",
+      "pre": "",
+      "release": {
+        "tag": "v0.5.0",
+        "date": "2026-12-11",
+        "url": "https://github.com/TsukiNi22/libasmatic/releases/tag/v0.5.0"
+      },
+      "packages": [
+        {
+          "name": "libasmatic",
+          "version": "0.5.0-1",
+          "description": "Project libasmatic (global)"
+        },
+        {
+          "name": "libasmatic-as",
+          "version": "0.5.0-1",
+          "description": "Project libasmatic (asan)"
+        },
+        {
+          "name": "libasmatic-db",
+          "version": "0.5.0-1",
+          "description": "Project libasmatic (debug)"
+        },
+        {
+          "name": "libasmatic-dev",
+          "version": "0.5.0-1",
+          "description": "Project libasmatic (headers/cmake)"
+        },
+        {
+          "name": "libasmatic-dev-as",
+          "version": "0.5.0-1",
+          "description": "Project libasmatic (headers/cmake)"
+        },
+        {
+          "name": "libasmatic-dev-db",
+          "version": "0.5.0-1",
+          "description": "Project libasmatic (headers/cmake)"
+        },
+        {
+          "name": "libasmatic-dev-op",
+          "version": "0.5.0-1",
+          "description": "Project libasmatic (headers/cmake)"
+        },
+        {
+          "name": "libasmatic-op",
+          "version": "0.5.0-1",
+          "description": "Project libasmatic (optimized)"
+        }
+      ],
+      "updated": "2026-12-17"
     }
   ]
 }
