@@ -191,6 +191,96 @@
       "updated": "2026-12-18"
     },
     {
+      "name": "libx",
+      "repo": "libx",
+      "category": "ai-made",
+      "private": false,
+      "main": "libx",
+      "summary": {
+        "en": "Common C++20 library of the x applications, beside libutils: folders, settings, logs, service, command line, doctor",
+        "fr": "Bibliothèque C++20 commune des applications x, à côté de libutils : dossiers, réglages, journaux, service, ligne de commande, doctor"
+      },
+      "repository": "https://github.com/TsukiNi22/libx",
+      "pages": "https://tsukini22.github.io/libx",
+      "docs": "https://tsukini22.github.io/libx/docs/",
+      "formats": {
+        "rpm": {
+          "releases": [
+            "44"
+          ],
+          "arches": [
+            "x86_64"
+          ]
+        },
+        "deb": {
+          "arches": [
+            "amd64"
+          ]
+        },
+        "arch": {
+          "db": "libx",
+          "arches": [
+            "x86_64"
+          ]
+        }
+      },
+      "version": "0.1.0-1",
+      "pre": "",
+      "release": {
+        "tag": "v0.1.0",
+        "date": "2026-12-23",
+        "url": "https://github.com/TsukiNi22/libx/releases/tag/v0.1.0"
+      },
+      "packages": [
+        {
+          "name": "libx",
+          "version": "0.1.0-1",
+          "description": "libx (headers & optimized libraries)"
+        },
+        {
+          "name": "libx-as",
+          "version": "0.1.0-1",
+          "description": "libx (Asan libraries)"
+        },
+        {
+          "name": "libx-db",
+          "version": "0.1.0-1",
+          "description": "libx (Debug libraries)"
+        },
+        {
+          "name": "libx-dev",
+          "version": "0.1.0-1",
+          "description": "libx (headers/cmake)"
+        },
+        {
+          "name": "libx-op",
+          "version": "0.1.0-1",
+          "description": "libx (Optimized libraries)"
+        },
+        {
+          "name": "mingw64-libx",
+          "version": "0.1.0-1",
+          "description": "libx (headers & optimized libraries)"
+        },
+        {
+          "name": "mingw64-libx-db",
+          "version": "0.1.0-1",
+          "description": "libx (Debug libraries)"
+        },
+        {
+          "name": "mingw64-libx-dev",
+          "version": "0.1.0-1",
+          "description": "libx (headers/cmake)"
+        },
+        {
+          "name": "mingw64-libx-op",
+          "version": "0.1.0-1",
+          "description": "libx (Optimized libraries)"
+        }
+      ],
+      "updated": "2026-12-23"
+    },
+    {
       "name": "brain",
       "repo": "banana-brain",
       "category": "hand-made",
@@ -809,36 +899,36 @@
           ]
         }
       },
-      "version": "3.16.1-1",
+      "version": "3.22.1-1",
       "pre": "",
       "release": {
-        "tag": "v3.16.1",
-        "date": "2026-12-17",
-        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v3.16.1"
+        "tag": "v3.22.1",
+        "date": "2026-12-23",
+        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v3.22.1"
       },
       "packages": [
         {
           "name": "xcluster",
-          "version": "3.16.1-1",
+          "version": "3.22.1-1",
           "description": "Project xcluster (global)"
         },
         {
           "name": "xcluster-as",
-          "version": "3.16.1-1",
+          "version": "3.22.1-1",
           "description": "Project xcluster (asan)"
         },
         {
           "name": "xcluster-db",
-          "version": "3.16.1-1",
+          "version": "3.22.1-1",
           "description": "Project xcluster (debug)"
         },
         {
           "name": "xcluster-op",
-          "version": "3.16.1-1",
+          "version": "3.22.1-1",
           "description": "Project xcluster (optimized)"
         }
       ],
-      "updated": "2026-12-18"
+      "updated": "2026-12-23"
     },
     {
       "name": "libasmatic",

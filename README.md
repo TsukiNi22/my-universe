@@ -40,11 +40,12 @@ The packages stay in the gh-pages repository of each project, my-universe only r
 
 | Name + Link | Version | Pre-release | Formats | Release | Last Update | Content |
 | ----------- | ------- | ----------- | ------- | ------- | ----------- | ------- |
+| [libx](https://github.com/TsukiNi22/libx) | `0.1.0` | - | `rpm` `deb` `arch` | [v0.1.0](https://github.com/TsukiNi22/libx/releases/tag/v0.1.0) | ![](https://img.shields.io/github/last-commit/TsukiNi22/libx) | Common C++20 library of the x applications, beside libutils: folders, settings, logs, service, command line, doctor |
 | [xstyle](https://github.com/TsukiNi22/xstyle) | `1.7.1` | - | `rpm` `deb` `arch` | [v1.7.1](https://github.com/TsukiNi22/xstyle/releases/tag/v1.7.1) | ![](https://img.shields.io/github/last-commit/TsukiNi22/xstyle) | Checker and fixer of my coding style: C++20 / libutils first, then Python, shell, Rust, CMake and generic rules |
 | [xdesk](https://github.com/TsukiNi22/xdesk) | `1.9.3` | - | `rpm` `deb` `arch` | [v1.9.3](https://github.com/TsukiNi22/xdesk/releases/tag/v1.9.3) | ![](https://img.shields.io/github/last-commit/TsukiNi22/xdesk) | Remote desktop and terminal in one binary (Windows / Unix), Qt6 or TTY, TLS 1.3 post-quantum |
 | [xmouse](https://github.com/TsukiNi22/xmouse) | `1.0.17` | - | `rpm` `deb` `arch` | [v1.0.17](https://github.com/TsukiNi22/xmouse/releases/tag/v1.0.17) | ![](https://img.shields.io/github/last-commit/TsukiNi22/xmouse) | One cursor, keyboard and clipboard across a network of screens (Linux / Windows / Android), Qt6, TLS 1.3 post-quantum |
 | [xnote](https://github.com/TsukiNi22/xnote) | `-` | `1.4.0-8` | `rpm` `deb` `arch` | - | ![](https://img.shields.io/github/last-commit/TsukiNi22/xnote) | Next x tool on the same base (C++20, libutils, CI/CD, signed packages, docs): its features are on the way |
-| [xcluster](https://github.com/TsukiNi22/xcluster) | `3.16.1` | - | `rpm` `deb` `arch` | [v3.16.1](https://github.com/TsukiNi22/xcluster/releases/tag/v3.16.1) | ![](https://img.shields.io/github/last-commit/TsukiNi22/xcluster) | Runs many Claude Code sessions at once (terminal, window, web page, phone), driven by a global session by text or voice |
+| [xcluster](https://github.com/TsukiNi22/xcluster) | `3.22.1` | - | `rpm` `deb` `arch` | [v3.22.1](https://github.com/TsukiNi22/xcluster/releases/tag/v3.22.1) | ![](https://img.shields.io/github/last-commit/TsukiNi22/xcluster) | Runs many Claude Code sessions at once (terminal, window, web page, phone), driven by a global session by text or voice |
 <!-- universe:catalog:end -->
 
 ## Quick Setup - 1 (All)
