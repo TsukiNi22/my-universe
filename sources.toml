@@ -25,8 +25,8 @@ name = "libx"
 repo = "libx"
 category = "ai-made"
 main = "libx"
-summary_en = "Common C++20 library of the x applications, beside libutils: folders, settings, logs, service, command line, doctor"
-summary_fr = "Bibliothèque C++20 commune des applications x, à côté de libutils : dossiers, réglages, journaux, service, ligne de commande, doctor"
+summary_en = "Common C++20 library of the x applications, beside libutils: application base, design, security, terminal, desktop, network, web, Qt widgets, suite, MCP, test kit"
+summary_fr = "Bibliothèque C++20 commune des applications x, à côté de libutils : base d'application, design, sécurité, terminal, bureau, réseau, web, widgets Qt, suite, MCP, kit de test"
 docs = "https://tsukini22.github.io/libx/docs/"
 
 [[source]]
