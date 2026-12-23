@@ -21,6 +21,15 @@ summary_fr = "Bibliothèque C++20 pour plein d'outils : arguments, exceptions, r
 docs = "https://tsukini22.github.io/libutils/docs/"
 
 [[source]]
+name = "libx"
+repo = "libx"
+category = "ai-made"
+main = "libx"
+summary_en = "Common C++20 library of the x applications, beside libutils: folders, settings, logs, service, command line, doctor"
+summary_fr = "Bibliothèque C++20 commune des applications x, à côté de libutils : dossiers, réglages, journaux, service, ligne de commande, doctor"
+docs = "https://tsukini22.github.io/libx/docs/"
+
+[[source]]
 name = "brain"
 repo = "banana-brain"
 category = "hand-made"
