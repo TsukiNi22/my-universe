@@ -553,52 +553,52 @@
           ]
         }
       },
-      "version": "1.7.4-1",
-      "pre": "1.7.4-20",
+      "version": "1.7.5-1",
+      "pre": "1.7.5-22",
       "release": {
-        "tag": "v1.7.4",
+        "tag": "v1.7.5",
         "date": "2026-12-24",
-        "url": "https://github.com/TsukiNi22/xstyle/releases/tag/v1.7.4"
+        "url": "https://github.com/TsukiNi22/xstyle/releases/tag/v1.7.5"
       },
       "packages": [
         {
           "name": "xstyle",
-          "version": "1.7.4-1",
+          "version": "1.7.5-1",
           "description": "Coding style checker / fixer (global)"
         },
         {
           "name": "xstyle-as",
-          "version": "1.7.4-1",
+          "version": "1.7.5-1",
           "description": "Coding style checker / fixer (asan)"
         },
         {
           "name": "xstyle-as-pre",
-          "version": "1.7.4-20",
+          "version": "1.7.5-22",
           "description": "Coding style checker / fixer (asan)"
         },
         {
           "name": "xstyle-db",
-          "version": "1.7.4-1",
+          "version": "1.7.5-1",
           "description": "Coding style checker / fixer (debug)"
         },
         {
           "name": "xstyle-db-pre",
-          "version": "1.7.4-20",
+          "version": "1.7.5-22",
           "description": "Coding style checker / fixer (debug)"
         },
         {
           "name": "xstyle-op",
-          "version": "1.7.4-1",
+          "version": "1.7.5-1",
           "description": "Coding style checker / fixer (optimized)"
         },
         {
           "name": "xstyle-op-pre",
-          "version": "1.7.4-20",
+          "version": "1.7.5-22",
           "description": "Coding style checker / fixer (optimized)"
         },
         {
           "name": "xstyle-pre",
-          "version": "1.7.4-20",
+          "version": "1.7.5-22",
           "description": "Coding style checker / fixer (global)"
         }
       ],
