@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-12-23",
+  "updated": "2026-12-24",
   "sources": [
     {
       "name": "libutils",
@@ -553,22 +553,22 @@
           ]
         }
       },
-      "version": "1.7.1-1",
+      "version": "1.7.2-1",
       "pre": "1.2.0-3",
       "release": {
-        "tag": "v1.7.1",
-        "date": "2026-12-23",
-        "url": "https://github.com/TsukiNi22/xstyle/releases/tag/v1.7.1"
+        "tag": "v1.7.2",
+        "date": "2026-12-24",
+        "url": "https://github.com/TsukiNi22/xstyle/releases/tag/v1.7.2"
       },
       "packages": [
         {
           "name": "xstyle",
-          "version": "1.7.1-1",
+          "version": "1.7.2-1",
           "description": "Coding style checker / fixer (global)"
         },
         {
           "name": "xstyle-as",
-          "version": "1.7.1-1",
+          "version": "1.7.2-1",
           "description": "Coding style checker / fixer (asan)"
         },
         {
@@ -578,7 +578,7 @@
         },
         {
           "name": "xstyle-db",
-          "version": "1.7.1-1",
+          "version": "1.7.2-1",
           "description": "Coding style checker / fixer (debug)"
         },
         {
@@ -588,7 +588,7 @@
         },
         {
           "name": "xstyle-op",
-          "version": "1.7.1-1",
+          "version": "1.7.2-1",
           "description": "Coding style checker / fixer (optimized)"
         },
         {
@@ -602,7 +602,7 @@
           "description": "Coding style checker / fixer (global)"
         }
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "name": "xdesk",
@@ -638,51 +638,51 @@
           ]
         }
       },
-      "version": "1.9.3-1",
+      "version": "1.9.4-1",
       "pre": "",
       "release": {
-        "tag": "v1.9.3",
-        "date": "2026-12-22",
-        "url": "https://github.com/TsukiNi22/xdesk/releases/tag/v1.9.3"
+        "tag": "v1.9.4",
+        "date": "2026-12-24",
+        "url": "https://github.com/TsukiNi22/xdesk/releases/tag/v1.9.4"
       },
       "packages": [
         {
           "name": "mingw64-xdesk",
-          "version": "1.9.3-1",
+          "version": "1.9.4-1",
           "description": "Project xdesk (global)"
         },
         {
           "name": "mingw64-xdesk-db",
-          "version": "1.9.3-1",
+          "version": "1.9.4-1",
           "description": "Project xdesk (debug)"
         },
         {
           "name": "mingw64-xdesk-op",
-          "version": "1.9.3-1",
+          "version": "1.9.4-1",
           "description": "Project xdesk (optimized)"
         },
         {
           "name": "xdesk",
-          "version": "1.9.3-1",
+          "version": "1.9.4-1",
           "description": "Project xdesk (global)"
         },
         {
           "name": "xdesk-as",
-          "version": "1.9.3-1",
+          "version": "1.9.4-1",
           "description": "Project xdesk (asan)"
         },
         {
           "name": "xdesk-db",
-          "version": "1.9.3-1",
+          "version": "1.9.4-1",
           "description": "Project xdesk (debug)"
         },
         {
           "name": "xdesk-op",
-          "version": "1.9.3-1",
+          "version": "1.9.4-1",
           "description": "Project xdesk (optimized)"
         }
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "name": "xmouse",
@@ -718,22 +718,22 @@
           ]
         }
       },
-      "version": "1.0.17-1",
+      "version": "1.0.18-1",
       "pre": "1.0.16-19",
       "release": {
-        "tag": "v1.0.17",
-        "date": "2026-12-02",
-        "url": "https://github.com/TsukiNi22/xmouse/releases/tag/v1.0.17"
+        "tag": "v1.0.18",
+        "date": "2026-12-24",
+        "url": "https://github.com/TsukiNi22/xmouse/releases/tag/v1.0.18"
       },
       "packages": [
         {
           "name": "mingw64-xmouse",
-          "version": "1.0.17-1",
+          "version": "1.0.18-1",
           "description": "Project xmouse (global)"
         },
         {
           "name": "mingw64-xmouse-db",
-          "version": "1.0.17-1",
+          "version": "1.0.18-1",
           "description": "Project xmouse (debug)"
         },
         {
@@ -743,7 +743,7 @@
         },
         {
           "name": "mingw64-xmouse-op",
-          "version": "1.0.17-1",
+          "version": "1.0.18-1",
           "description": "Project xmouse (optimized)"
         },
         {
@@ -758,12 +758,12 @@
         },
         {
           "name": "xmouse",
-          "version": "1.0.17-1",
+          "version": "1.0.18-1",
           "description": "Project xmouse (global)"
         },
         {
           "name": "xmouse-as",
-          "version": "1.0.17-1",
+          "version": "1.0.18-1",
           "description": "Project xmouse (asan)"
         },
         {
@@ -773,7 +773,7 @@
         },
         {
           "name": "xmouse-db",
-          "version": "1.0.17-1",
+          "version": "1.0.18-1",
           "description": "Project xmouse (debug)"
         },
         {
@@ -783,7 +783,7 @@
         },
         {
           "name": "xmouse-op",
-          "version": "1.0.17-1",
+          "version": "1.0.18-1",
           "description": "Project xmouse (optimized)"
         },
         {
@@ -797,7 +797,7 @@
           "description": "Project xmouse (global)"
         }
       ],
-      "updated": "2026-12-02"
+      "updated": "2026-12-24"
     },
     {
       "name": "xnote",
@@ -912,9 +912,9 @@
       "version": "3.22.1-1",
       "pre": "",
       "release": {
-        "tag": "v3.22.1",
-        "date": "2026-12-23",
-        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v3.22.1"
+        "tag": "v3.23.1",
+        "date": "2026-12-24",
+        "url": "https://github.com/TsukiNi22/xcluster/releases/tag/v3.23.1"
       },
       "packages": [
         {
