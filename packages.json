@@ -909,7 +909,7 @@
           ]
         }
       },
-      "version": "3.22.1-1",
+      "version": "3.23.1-1",
       "pre": "",
       "release": {
         "tag": "v3.23.1",
@@ -919,26 +919,26 @@
       "packages": [
         {
           "name": "xcluster",
-          "version": "3.22.1-1",
+          "version": "3.23.1-1",
           "description": "Project xcluster (global)"
         },
         {
           "name": "xcluster-as",
-          "version": "3.22.1-1",
+          "version": "3.23.1-1",
           "description": "Project xcluster (asan)"
         },
         {
           "name": "xcluster-db",
-          "version": "3.22.1-1",
+          "version": "3.23.1-1",
           "description": "Project xcluster (debug)"
         },
         {
           "name": "xcluster-op",
-          "version": "3.22.1-1",
+          "version": "3.23.1-1",
           "description": "Project xcluster (optimized)"
         }
       ],
-      "updated": "2026-12-23"
+      "updated": "2026-12-24"
     },
     {
       "name": "libasmatic",
