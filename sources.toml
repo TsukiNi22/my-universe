@@ -79,8 +79,8 @@ name = "xnote"
 repo = "xnote"
 category = "ai-made"
 main = "xnote"
-summary_en = "Next x tool on the same base (C++20, libutils, CI/CD, signed packages, docs): its features are on the way"
-summary_fr = "Prochain outil x sur la même base (C++20, libutils, CI/CD, paquets signés, doc) : ses fonctions arrivent"
+summary_en = "Local notebook app (Notebook, Profiler and Vault in one binary), data kept in a folder on your machine, in the clear or sealed"
+summary_fr = "Carnet local (Notebook, Profiler et Vault en un binaire), données gardées dans un dossier de votre machine, en clair ou scellées"
 docs = "https://tsukini22.github.io/xnote/docs/"
 
 [[source]]
@@ -91,6 +91,15 @@ main = "xcluster"
 summary_en = "Runs many Claude Code sessions at once (terminal, window, web page, phone), driven by a global session by text or voice"
 summary_fr = "Lance plein de sessions Claude Code à la fois (terminal, fenêtre, page web, téléphone), pilotées par une session globale au texte ou à la voix"
 docs = "https://tsukini22.github.io/xcluster/docs/"
+
+[[source]]
+name = "xsynapse"
+repo = "xsynapse"
+category = "ai-made"
+main = "xsynapse"
+summary_en = "Knowledge vault of linked notes, for people and AI agents, at low token cost: search, MCP server, window, terminal, web, Android, graph"
+summary_fr = "Coffre de connaissances fait de notes liées, pour les humains et les agents IA, à faible coût en tokens : recherche, serveur MCP, fenêtre, terminal, web, Android, graphe"
+docs = "https://tsukini22.github.io/xsynapse/docs/"
 
 [[source]]
 name = "libasmatic"
