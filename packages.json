@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "sources": [
     {
       "name": "libutils",
@@ -224,71 +224,71 @@
           ]
         }
       },
-      "version": "0.7.0-1",
+      "version": "0.8.0-1",
       "pre": "",
       "release": {
-        "tag": "v0.7.0",
-        "date": "2026-12-24",
-        "url": "https://github.com/TsukiNi22/libx/releases/tag/v0.7.0"
+        "tag": "v0.8.0",
+        "date": "2026-12-25",
+        "url": "https://github.com/TsukiNi22/libx/releases/tag/v0.8.0"
       },
       "packages": [
         {
           "name": "libx",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (headers & optimized libraries)"
         },
         {
           "name": "libx-as",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (Asan libraries)"
         },
         {
           "name": "libx-db",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (Debug libraries)"
         },
         {
           "name": "libx-dev",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (headers/cmake)"
         },
         {
           "name": "libx-op",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (Optimized libraries)"
         },
         {
           "name": "libx-testkit-ui-dev",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (dependencies of the section testkit_ui)"
         },
         {
           "name": "libx-ui-dev",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (dependencies of the section ui)"
         },
         {
           "name": "mingw64-libx",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (headers & optimized libraries)"
         },
         {
           "name": "mingw64-libx-db",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (Debug libraries)"
         },
         {
           "name": "mingw64-libx-dev",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (headers/cmake)"
         },
         {
           "name": "mingw64-libx-op",
-          "version": "0.7.0-1",
+          "version": "0.8.0-1",
           "description": "libx (Optimized libraries)"
         }
       ],
-      "updated": "2026-12-24"
+      "updated": "2026-12-25"
     },
     {
       "name": "brain",
