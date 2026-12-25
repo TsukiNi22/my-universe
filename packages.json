@@ -553,22 +553,22 @@
           ]
         }
       },
-      "version": "1.7.5-1",
+      "version": "1.8.0-1",
       "pre": "1.7.5-22",
       "release": {
-        "tag": "v1.7.5",
-        "date": "2026-12-24",
-        "url": "https://github.com/TsukiNi22/xstyle/releases/tag/v1.7.5"
+        "tag": "v1.8.0",
+        "date": "2026-12-25",
+        "url": "https://github.com/TsukiNi22/xstyle/releases/tag/v1.8.0"
       },
       "packages": [
         {
           "name": "xstyle",
-          "version": "1.7.5-1",
+          "version": "1.8.0-1",
           "description": "Coding style checker / fixer (global)"
         },
         {
           "name": "xstyle-as",
-          "version": "1.7.5-1",
+          "version": "1.8.0-1",
           "description": "Coding style checker / fixer (asan)"
         },
         {
@@ -578,7 +578,7 @@
         },
         {
           "name": "xstyle-db",
-          "version": "1.7.5-1",
+          "version": "1.8.0-1",
           "description": "Coding style checker / fixer (debug)"
         },
         {
@@ -588,7 +588,7 @@
         },
         {
           "name": "xstyle-op",
-          "version": "1.7.5-1",
+          "version": "1.8.0-1",
           "description": "Coding style checker / fixer (optimized)"
         },
         {
@@ -602,7 +602,7 @@
           "description": "Coding style checker / fixer (global)"
         }
       ],
-      "updated": "2026-12-24"
+      "updated": "2026-12-25"
     },
     {
       "name": "xdesk",
@@ -841,8 +841,8 @@
       "private": false,
       "main": "xnote",
       "summary": {
-        "en": "Next x tool on the same base (C++20, libutils, CI/CD, signed packages, docs): its features are on the way",
-        "fr": "Prochain outil x sur la même base (C++20, libutils, CI/CD, paquets signés, doc) : ses fonctions arrivent"
+        "en": "Local notebook app (Notebook, Profiler and Vault in one binary), data kept in a folder on your machine, in the clear or sealed",
+        "fr": "Carnet local (Notebook, Profiler et Vault en un binaire), données gardées dans un dossier de votre machine, en clair ou scellées"
       },
       "repository": "https://github.com/TsukiNi22/xnote",
       "pages": "https://tsukini22.github.io/xnote",
@@ -974,6 +974,61 @@
         }
       ],
       "updated": "2026-12-24"
+    },
+    {
+      "name": "xsynapse",
+      "repo": "xsynapse",
+      "category": "ai-made",
+      "private": false,
+      "main": "xsynapse",
+      "summary": {
+        "en": "Knowledge vault of linked notes, for people and AI agents, at low token cost: search, MCP server, window, terminal, web, Android, graph",
+        "fr": "Coffre de connaissances fait de notes liées, pour les humains et les agents IA, à faible coût en tokens : recherche, serveur MCP, fenêtre, terminal, web, Android, graphe"
+      },
+      "repository": "https://github.com/TsukiNi22/xsynapse",
+      "pages": "https://tsukini22.github.io/xsynapse",
+      "docs": "https://tsukini22.github.io/xsynapse/docs/",
+      "formats": {
+        "rpm": {
+          "releases": [
+            "44"
+          ],
+          "arches": [
+            "x86_64"
+          ]
+        },
+        "deb": {
+          "arches": [
+            "amd64"
+          ]
+        },
+        "arch": {
+          "db": "xsynapse",
+          "arches": [
+            "x86_64"
+          ]
+        }
+      },
+      "version": "1.0.0-1",
+      "pre": "",
+      "release": {
+        "tag": "v1.0.0",
+        "date": "2026-12-25",
+        "url": "https://github.com/TsukiNi22/xsynapse/releases/tag/v1.0.0"
+      },
+      "packages": [
+        {
+          "name": "mingw64-xsynapse",
+          "version": "1.0.0-1",
+          "description": "Knowledge vault for people and AI agents: notes, links, search and graph"
+        },
+        {
+          "name": "xsynapse",
+          "version": "1.0.0-1",
+          "description": "Knowledge vault for people and AI agents: notes, links, search and graph"
+        }
+      ],
+      "updated": "2026-12-25"
     },
     {
       "name": "libasmatic",
