@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "sources": [
     {
       "name": "libutils",
@@ -869,46 +869,46 @@
         }
       },
       "version": "",
-      "pre": "1.4.0-8",
+      "pre": "1.11.0-16",
       "release": null,
       "packages": [
         {
           "name": "mingw64-xnote-db-pre",
-          "version": "1.4.0-8",
+          "version": "1.11.0-16",
           "description": "Project xnote (debug)"
         },
         {
           "name": "mingw64-xnote-op-pre",
-          "version": "1.4.0-8",
+          "version": "1.11.0-16",
           "description": "Project xnote (optimized)"
         },
         {
           "name": "mingw64-xnote-pre",
-          "version": "1.4.0-8",
+          "version": "1.11.0-16",
           "description": "Project xnote (global)"
         },
         {
           "name": "xnote-as-pre",
-          "version": "1.4.0-8",
+          "version": "1.11.0-16",
           "description": "Project xnote (asan)"
         },
         {
           "name": "xnote-db-pre",
-          "version": "1.4.0-8",
+          "version": "1.11.0-16",
           "description": "Project xnote (debug)"
         },
         {
           "name": "xnote-op-pre",
-          "version": "1.4.0-8",
+          "version": "1.11.0-16",
           "description": "Project xnote (optimized)"
         },
         {
           "name": "xnote-pre",
-          "version": "1.4.0-8",
+          "version": "1.11.0-16",
           "description": "Project xnote (global)"
         }
       ],
-      "updated": "2026-12-06"
+      "updated": "2026-12-26"
     },
     {
       "name": "xcluster",
