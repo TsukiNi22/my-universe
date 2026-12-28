@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "sources": [
     {
       "name": "libutils",
@@ -553,22 +553,22 @@
           ]
         }
       },
-      "version": "1.8.2-1",
+      "version": "1.9.0-1",
       "pre": "1.7.5-22",
       "release": {
-        "tag": "v1.8.2",
-        "date": "2026-12-26",
-        "url": "https://github.com/TsukiNi22/xstyle/releases/tag/v1.8.2"
+        "tag": "v1.9.0",
+        "date": "2026-12-27",
+        "url": "https://github.com/TsukiNi22/xstyle/releases/tag/v1.9.0"
       },
       "packages": [
         {
           "name": "xstyle",
-          "version": "1.8.2-1",
+          "version": "1.9.0-1",
           "description": "Coding style checker / fixer (global)"
         },
         {
           "name": "xstyle-as",
-          "version": "1.8.2-1",
+          "version": "1.9.0-1",
           "description": "Coding style checker / fixer (asan)"
         },
         {
@@ -578,7 +578,7 @@
         },
         {
           "name": "xstyle-db",
-          "version": "1.8.2-1",
+          "version": "1.9.0-1",
           "description": "Coding style checker / fixer (debug)"
         },
         {
@@ -588,7 +588,7 @@
         },
         {
           "name": "xstyle-op",
-          "version": "1.8.2-1",
+          "version": "1.9.0-1",
           "description": "Coding style checker / fixer (optimized)"
         },
         {
@@ -602,7 +602,7 @@
           "description": "Coding style checker / fixer (global)"
         }
       ],
-      "updated": "2026-12-27"
+      "updated": "2026-12-28"
     },
     {
       "name": "xdesk",
