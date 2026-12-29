@@ -638,23 +638,23 @@
           ]
         }
       },
-      "version": "1.9.6-1",
+      "version": "1.9.8-1",
       "pre": "1.9.6-8",
       "release": {
-        "tag": "v1.9.6",
-        "date": "2026-12-24",
-        "url": "https://github.com/TsukiNi22/xdesk/releases/tag/v1.9.6"
+        "tag": "v1.9.8",
+        "date": "2026-12-29",
+        "url": "https://github.com/TsukiNi22/xdesk/releases/tag/v1.9.8"
       },
       "packages": [
         {
           "name": "mingw64-xdesk",
-          "version": "1.9.6-1",
-          "description": "Project xdesk (global)"
+          "description": "Project xdesk (global)",
+          "version": "1.9.8-1"
         },
         {
           "name": "mingw64-xdesk-db",
-          "version": "1.9.6-1",
-          "description": "Project xdesk (debug)"
+          "description": "Project xdesk (debug)",
+          "version": "1.9.8-1"
         },
         {
           "name": "mingw64-xdesk-db-pre",
@@ -663,8 +663,8 @@
         },
         {
           "name": "mingw64-xdesk-op",
-          "version": "1.9.6-1",
-          "description": "Project xdesk (optimized)"
+          "description": "Project xdesk (optimized)",
+          "version": "1.9.8-1"
         },
         {
           "name": "mingw64-xdesk-op-pre",
@@ -678,13 +678,13 @@
         },
         {
           "name": "xdesk",
-          "version": "1.9.6-1",
-          "description": "Project xdesk (global)"
+          "description": "Project xdesk (global)",
+          "version": "1.9.8-1"
         },
         {
           "name": "xdesk-as",
-          "version": "1.9.6-1",
-          "description": "Project xdesk (asan)"
+          "description": "Project xdesk (asan)",
+          "version": "1.9.8-1"
         },
         {
           "name": "xdesk-as-pre",
@@ -693,8 +693,8 @@
         },
         {
           "name": "xdesk-db",
-          "version": "1.9.6-1",
-          "description": "Project xdesk (debug)"
+          "description": "Project xdesk (debug)",
+          "version": "1.9.8-1"
         },
         {
           "name": "xdesk-db-pre",
@@ -703,8 +703,8 @@
         },
         {
           "name": "xdesk-op",
-          "version": "1.9.6-1",
-          "description": "Project xdesk (optimized)"
+          "description": "Project xdesk (optimized)",
+          "version": "1.9.8-1"
         },
         {
           "name": "xdesk-op-pre",
@@ -717,7 +717,7 @@
           "description": "Project xdesk (global)"
         }
       ],
-      "updated": "2026-12-24"
+      "updated": "2026-12-29"
     },
     {
       "name": "xmouse",
@@ -753,23 +753,23 @@
           ]
         }
       },
-      "version": "1.0.20-1",
+      "version": "1.0.21-1",
       "pre": "1.0.20-25",
       "release": {
-        "tag": "v1.0.20",
-        "date": "2026-12-24",
-        "url": "https://github.com/TsukiNi22/xmouse/releases/tag/v1.0.20"
+        "tag": "v1.0.21",
+        "date": "2026-12-29",
+        "url": "https://github.com/TsukiNi22/xmouse/releases/tag/v1.0.21"
       },
       "packages": [
         {
           "name": "mingw64-xmouse",
-          "version": "1.0.20-1",
-          "description": "Project xmouse (global)"
+          "description": "Project xmouse (global)",
+          "version": "1.0.21-1"
         },
         {
           "name": "mingw64-xmouse-db",
-          "version": "1.0.20-1",
-          "description": "Project xmouse (debug)"
+          "description": "Project xmouse (debug)",
+          "version": "1.0.21-1"
         },
         {
           "name": "mingw64-xmouse-db-pre",
@@ -778,8 +778,8 @@
         },
         {
           "name": "mingw64-xmouse-op",
-          "version": "1.0.20-1",
-          "description": "Project xmouse (optimized)"
+          "description": "Project xmouse (optimized)",
+          "version": "1.0.21-1"
         },
         {
           "name": "mingw64-xmouse-op-pre",
@@ -793,13 +793,13 @@
         },
         {
           "name": "xmouse",
-          "version": "1.0.20-1",
-          "description": "Project xmouse (global)"
+          "description": "Project xmouse (global)",
+          "version": "1.0.21-1"
         },
         {
           "name": "xmouse-as",
-          "version": "1.0.20-1",
-          "description": "Project xmouse (asan)"
+          "description": "Project xmouse (asan)",
+          "version": "1.0.21-1"
         },
         {
           "name": "xmouse-as-pre",
@@ -808,8 +808,8 @@
         },
         {
           "name": "xmouse-db",
-          "version": "1.0.20-1",
-          "description": "Project xmouse (debug)"
+          "description": "Project xmouse (debug)",
+          "version": "1.0.21-1"
         },
         {
           "name": "xmouse-db-pre",
@@ -818,8 +818,8 @@
         },
         {
           "name": "xmouse-op",
-          "version": "1.0.20-1",
-          "description": "Project xmouse (optimized)"
+          "description": "Project xmouse (optimized)",
+          "version": "1.0.21-1"
         },
         {
           "name": "xmouse-op-pre",
@@ -832,7 +832,7 @@
           "description": "Project xmouse (global)"
         }
       ],
-      "updated": "2026-12-24"
+      "updated": "2026-12-29"
     },
     {
       "name": "xnote",
