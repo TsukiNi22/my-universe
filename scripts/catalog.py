@@ -235,22 +235,26 @@ def parse_arch(data: bytes) -> list[dict]: # Database of a pacman repository (ta
     return packages
 
 def read_packages(source: HttpSource | LocalSource, formats: dict) -> list[dict]: # Packages of a repository (deb > rpm > arch)
+    found: list[list[dict]] = []
     if "deb" in formats:
         arch = "amd64" if "amd64" in formats["deb"]["arches"] else formats["deb"]["arches"][0]
         data = source.read(f"debian/dists/{VALUES.DEB_SUITE}/main/binary-{arch}/Packages")
         if data is not None:
-            return parse_deb(data.decode("utf-8", "replace"))
+            found.append(parse_deb(data.decode("utf-8", "replace")))
     if "rpm" in formats:
         arch = "x86_64" if "x86_64" in formats["rpm"]["arches"] else formats["rpm"]["arches"][0]
-        packages = parse_rpm(source, f"fedora/{formats['rpm']['releases'][-1]}/{arch}")
-        if packages:
-            return packages
+        found.append(parse_rpm(source, f"fedora/{formats['rpm']['releases'][-1]}/{arch}"))
     if "arch" in formats:
         arch = "x86_64" if "x86_64" in formats["arch"]["arches"] else formats["arch"]["arches"][0]
         data = source.read(f"arch/{arch}/{formats['arch']['db']}.db")
         if data is not None:
-            return parse_arch(data)
-    return []
+            found.append(parse_arch(data))
+    found = [packages for packages in found if packages]
+    if not found:
+        return []
+    # The first format gives the names, the others may hold a newer version of one (a format left behind by a release)
+    names = {package["name"] for package in found[0]}
+    return found[0] + [package for packages in found[1:] for package in packages if package["name"] in names]
 
 def latest(packages: list[dict]) -> dict[str, dict]: # Latest version of every package name
     best: dict[str, dict] = {}
