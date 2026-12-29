@@ -224,7 +224,7 @@
           ]
         }
       },
-      "version": "0.8.0-1",
+      "version": "0.8.1-1",
       "pre": "",
       "release": {
         "tag": "v0.8.1",
@@ -234,38 +234,38 @@
       "packages": [
         {
           "name": "libx",
-          "version": "0.8.0-1",
-          "description": "libx (headers & optimized libraries)"
+          "description": "libx (headers & optimized libraries)",
+          "version": "0.8.1-1"
         },
         {
           "name": "libx-as",
-          "version": "0.8.0-1",
-          "description": "libx (Asan libraries)"
+          "description": "libx (Asan libraries)",
+          "version": "0.8.1-1"
         },
         {
           "name": "libx-db",
-          "version": "0.8.0-1",
-          "description": "libx (Debug libraries)"
+          "description": "libx (Debug libraries)",
+          "version": "0.8.1-1"
         },
         {
           "name": "libx-dev",
-          "version": "0.8.0-1",
-          "description": "libx (headers/cmake)"
+          "description": "libx (headers/cmake)",
+          "version": "0.8.1-1"
         },
         {
           "name": "libx-op",
-          "version": "0.8.0-1",
-          "description": "libx (Optimized libraries)"
+          "description": "libx (Optimized libraries)",
+          "version": "0.8.1-1"
         },
         {
           "name": "libx-testkit-ui-dev",
-          "version": "0.8.0-1",
-          "description": "libx (dependencies of the section testkit_ui)"
+          "description": "libx (dependencies of the section testkit_ui)",
+          "version": "0.8.1-1"
         },
         {
           "name": "libx-ui-dev",
-          "version": "0.8.0-1",
-          "description": "libx (dependencies of the section ui)"
+          "description": "libx (dependencies of the section ui)",
+          "version": "0.8.1-1"
         },
         {
           "name": "mingw64-libx",
