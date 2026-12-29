@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-12-28",
+  "updated": "2026-12-29",
   "sources": [
     {
       "name": "libutils",
@@ -1065,86 +1065,86 @@
         }
       },
       "version": "",
-      "pre": "0.9.0-11",
+      "pre": "0.11.0-13",
       "release": null,
       "packages": [
         {
           "name": "libasmatic-as-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (asan)"
         },
         {
           "name": "libasmatic-as-pruned-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (asan)"
         },
         {
           "name": "libasmatic-db-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (debug)"
         },
         {
           "name": "libasmatic-db-pruned-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (debug)"
         },
         {
           "name": "libasmatic-dev-as-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (headers/cmake)"
         },
         {
           "name": "libasmatic-dev-as-pruned-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (headers/cmake)"
         },
         {
           "name": "libasmatic-dev-db-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (headers/cmake)"
         },
         {
           "name": "libasmatic-dev-db-pruned-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (headers/cmake)"
         },
         {
           "name": "libasmatic-dev-op-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (headers/cmake)"
         },
         {
           "name": "libasmatic-dev-op-pruned-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (headers/cmake)"
         },
         {
           "name": "libasmatic-dev-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (headers/cmake)"
         },
         {
           "name": "libasmatic-op-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (optimized)"
         },
         {
           "name": "libasmatic-op-pruned-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (optimized)"
         },
         {
           "name": "libasmatic-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (global)"
         },
         {
           "name": "libasmatic-pruned-pre",
-          "version": "0.9.0-11",
+          "version": "0.11.0-13",
           "description": "Project libasmatic (global, without _start)"
         }
       ],
-      "updated": "2026-12-27"
+      "updated": "2026-12-29"
     }
   ]
 }
