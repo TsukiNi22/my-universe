@@ -3,7 +3,7 @@
   "pages": "https://tsukini22.github.io",
   "site": "https://tsukini22.github.io/my-universe",
   "key": "RPM-GPG-KEY-tsukini",
-  "updated": "2026-12-29",
+  "updated": "2026-12-31",
   "sources": [
     {
       "name": "libutils",
@@ -206,7 +206,9 @@
       "formats": {
         "rpm": {
           "releases": [
-            "44"
+            "44",
+            "45",
+            "46"
           ],
           "arches": [
             "x86_64"
@@ -224,71 +226,106 @@
           ]
         }
       },
-      "version": "0.8.1-1",
+      "version": "0.9.1-1",
       "pre": "",
       "release": {
-        "tag": "v0.8.1",
-        "date": "2026-12-29",
-        "url": "https://github.com/TsukiNi22/libx/releases/tag/v0.8.1"
+        "tag": "v0.9.1",
+        "date": "2026-12-30",
+        "url": "https://github.com/TsukiNi22/libx/releases/tag/v0.9.1"
       },
       "packages": [
         {
+          "name": "libutils-as-pre",
+          "version": "5.3.1",
+          "description": "C++20 utility library (asan)"
+        },
+        {
+          "name": "libutils-db-pre",
+          "version": "5.3.1",
+          "description": "C++20 utility library (debug)"
+        },
+        {
+          "name": "libutils-dev-as-pre",
+          "version": "5.3.1",
+          "description": "C++20 utility library (headers/cmake)"
+        },
+        {
+          "name": "libutils-dev-db-pre",
+          "version": "5.3.1",
+          "description": "C++20 utility library (headers/cmake)"
+        },
+        {
+          "name": "libutils-dev-op-pre",
+          "version": "5.3.1",
+          "description": "C++20 utility library (headers/cmake)"
+        },
+        {
+          "name": "libutils-dev-pre",
+          "version": "5.3.1",
+          "description": "C++20 utility library (headers/cmake)"
+        },
+        {
+          "name": "libutils-op-pre",
+          "version": "5.3.1",
+          "description": "C++20 utility library (optimized)"
+        },
+        {
           "name": "libx",
-          "description": "libx (headers & optimized libraries)",
-          "version": "0.8.1-1"
+          "version": "0.9.1-1",
+          "description": "libx (headers & optimized libraries)"
         },
         {
           "name": "libx-as",
-          "description": "libx (Asan libraries)",
-          "version": "0.8.1-1"
+          "version": "0.9.1-1",
+          "description": "libx (Asan libraries)"
         },
         {
           "name": "libx-db",
-          "description": "libx (Debug libraries)",
-          "version": "0.8.1-1"
+          "version": "0.9.1-1",
+          "description": "libx (Debug libraries)"
         },
         {
           "name": "libx-dev",
-          "description": "libx (headers/cmake)",
-          "version": "0.8.1-1"
+          "version": "0.9.1-1",
+          "description": "libx (headers/cmake)"
         },
         {
           "name": "libx-op",
-          "description": "libx (Optimized libraries)",
-          "version": "0.8.1-1"
+          "version": "0.9.1-1",
+          "description": "libx (Optimized libraries)"
         },
         {
           "name": "libx-testkit-ui-dev",
-          "description": "libx (dependencies of the section testkit_ui)",
-          "version": "0.8.1-1"
+          "version": "0.9.1-1",
+          "description": "libx (dependencies of the section testkit_ui)"
         },
         {
           "name": "libx-ui-dev",
-          "description": "libx (dependencies of the section ui)",
-          "version": "0.8.1-1"
+          "version": "0.9.1-1",
+          "description": "libx (dependencies of the section ui)"
         },
         {
           "name": "mingw64-libx",
-          "version": "0.8.1-1",
+          "version": "0.9.1-1",
           "description": "libx (headers & optimized libraries)"
         },
         {
           "name": "mingw64-libx-db",
-          "version": "0.8.1-1",
+          "version": "0.9.1-1",
           "description": "libx (Debug libraries)"
         },
         {
           "name": "mingw64-libx-dev",
-          "version": "0.8.1-1",
+          "version": "0.9.1-1",
           "description": "libx (headers/cmake)"
         },
         {
           "name": "mingw64-libx-op",
-          "version": "0.8.1-1",
+          "version": "0.9.1-1",
           "description": "libx (Optimized libraries)"
         }
       ],
-      "updated": "2026-12-29"
+      "updated": "2026-12-31"
     },
     {
       "name": "brain",
